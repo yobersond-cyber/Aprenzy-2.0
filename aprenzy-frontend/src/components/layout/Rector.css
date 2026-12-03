@@ -1,0 +1,791 @@
+/* APRENZY — estilos exclusivos del panel de Rector.
+   Mantiene la estructura visual del resto de roles y usa acentos vinotinto.
+   Importar desde RectorLayout.tsx. */
+:root { --rector-wine: #7f1d3f; --rector-wine-mid: #9f3158; --rector-rose: #e6a0b8; }
+
+.role-rector {
+  --role-primary: #7f1d3f;
+  --role-secondary: #9f3158;
+  --role-accent: #e6a0b8;
+  --role-glow: rgba(159, 49, 88, 0.20);
+}
+
+.role-rector .role-layout-sidebar {
+  background: linear-gradient(
+    180deg,
+    #35101f 0%,
+    #260d18 55%,
+    #160810 100%
+  ) !important;
+
+  border-right: 1px solid
+    rgba(190, 86, 121, 0.22) !important;
+}
+
+.role-rector .role-layout-logo {
+  background: linear-gradient(
+    135deg,
+    #64152f,
+    #9f3158,
+    #e6a0b8
+  ) !important;
+
+  color: #fff1f5 !important;
+
+  box-shadow: 0 0 24px
+    rgba(159, 49, 88, 0.28) !important;
+}
+
+.role-rector .role-layout-brand-info strong {
+  color: #fff1f5 !important;
+}
+
+.role-rector .role-layout-brand-info span {
+  color: #e6a0b8 !important;
+}
+
+.role-rector .role-layout-role-card {
+  background: rgba(159, 49, 88, 0.12) !important;
+  border: 1px solid rgba(190, 86, 121, 0.22) !important;
+}
+
+.role-rector .role-layout-role-icon {
+  background: rgba(245, 158, 11, 0.16) !important;
+  color: #e6a0b8 !important;
+}
+
+.role-rector .role-layout-role-card strong {
+  color: #ffffff !important;
+}
+
+.role-rector .role-layout-role-card span {
+  color: #e8cbd5 !important;
+}
+
+.role-rector .role-layout-nav-title {
+  color: #f0bfd0 !important;
+}
+
+.role-rector .role-layout-nav-button {
+  color: #d9c2ca !important;
+}
+
+.role-rector .role-layout-nav-button:hover {
+  background: rgba(159, 49, 88, 0.16) !important;
+  color: #fff1f5 !important;
+}
+
+.role-rector .role-layout-nav-active {
+  background: linear-gradient(
+    90deg,
+    rgba(159, 49, 88, 0.25),
+    rgba(190, 86, 121, 0.08)
+  ) !important;
+
+  color: #ffffff !important;
+  border-left: 3px solid #d8799a !important;
+}
+
+.role-rector .role-layout-nav-icon,
+.role-rector .role-layout-nav-arrow {
+  color: #d8799a !important;
+}
+
+.role-rector .role-layout-main {
+  background: linear-gradient(
+    145deg,
+    #13110c 0%,
+    #191409 50%,
+    #160810 100%
+  ) !important;
+}
+
+.role-rector .role-layout-topbar {
+  background: rgba(19, 17, 12, 0.94) !important;
+  border-bottom: 1px solid
+    rgba(190, 86, 121, 0.18) !important;
+}
+
+.role-rector .role-layout-section-title {
+  color: #fff1f5 !important;
+}
+
+.role-rector .role-layout-section-subtitle {
+  color: #d9b8c5 !important;
+}
+
+.role-rector .role-layout-user-text strong {
+  color: #ffffff !important;
+}
+
+.role-rector .role-layout-user-text span {
+  color: #e6a0b8 !important;
+}
+
+.role-rector .role-layout-avatar {
+  background: rgba(159, 49, 88, 0.16) !important;
+  border: 1px solid rgba(190, 86, 121, 0.24) !important;
+  color: #e6a0b8 !important;
+}
+
+.role-rector .coordinator-dashboard,
+.role-rector .coordinator-profile {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-bottom: 28px;
+}
+
+/* BIENVENIDA */
+
+.role-rector .coordinator-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  min-height: 250px;
+  padding: clamp(24px, 4vw, 40px);
+
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(159, 49, 88, 0.22),
+      transparent 34%
+    ),
+    linear-gradient(135deg, #35101f, #260d18 65%, #160810);
+
+  border: 1px solid rgba(190, 86, 121, 0.28);
+  border-radius: 23px;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.2);
+}
+
+.role-rector .coordinator-welcome-content {
+  max-width: 700px;
+  min-width: 0;
+}
+
+.role-rector .coordinator-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 12px;
+
+  color: #f4c5d5;
+  background: rgba(159, 49, 88, 0.16);
+  border: 1px solid rgba(190, 86, 121, 0.25);
+  border-radius: 30px;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.role-rector .coordinator-eyebrow {
+  margin: 23px 0 8px;
+  color: #e6a0b8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.role-rector .coordinator-welcome h1 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: clamp(29px, 4vw, 42px);
+  font-weight: 850;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.role-rector .coordinator-description {
+  max-width: 620px;
+  margin: 0;
+  color: #e8cbd5;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.role-rector .coordinator-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 22px;
+  padding: 10px 13px;
+
+  color: #fff1f5;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(244, 197, 213, 0.20);
+  border-radius: 10px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.role-rector .coordinator-date svg {
+  color: #e6a0b8;
+}
+
+/* DECORACIÓN */
+
+.role-rector .coordinator-hero-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 175px;
+  width: 175px;
+  height: 175px;
+}
+
+.role-rector .coordinator-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 140px;
+  height: 140px;
+
+  color: #f4c5d5;
+  background: linear-gradient(
+    145deg,
+    rgba(245, 158, 11, 0.25),
+    rgba(75, 19, 42, 0.65)
+  );
+
+  border: 1px solid rgba(190, 86, 121, 0.32);
+  border-radius: 38px;
+  transform: rotate(-8deg);
+}
+
+.role-rector .coordinator-hero-icon svg {
+  width: 64px;
+  height: 64px;
+  transform: rotate(8deg);
+}
+
+.role-rector .coordinator-dot {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: #e6a0b8;
+  border: 3px solid #35101f;
+  border-radius: 50%;
+}
+
+.role-rector .coordinator-dot-one {
+  top: 12px;
+  right: 15px;
+}
+
+.role-rector .coordinator-dot-two {
+  left: 17px;
+  bottom: 12px;
+  width: 20px;
+  height: 20px;
+}
+
+/* ENCABEZADO DE SECCIONES */
+
+.role-rector .coordinator-access-section {
+  margin-top: 31px;
+}
+
+.role-rector .coordinator-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 19px;
+}
+
+.role-rector .coordinator-section-eyebrow {
+  display: block;
+  margin-bottom: 7px;
+  color: #e6a0b8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.role-rector .coordinator-section-heading h2 {
+  margin: 0 0 7px;
+  color: #fff1f5;
+  font-size: clamp(21px, 3vw, 26px);
+  font-weight: 800;
+}
+
+.role-rector .coordinator-section-heading p {
+  margin: 0;
+  color: #d9c2ca;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.role-rector .coordinator-section-count {
+  padding: 8px 11px;
+  color: #f4c5d5;
+  background: rgba(159, 49, 88, 0.12);
+  border: 1px solid rgba(190, 86, 121, 0.22);
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ACCESOS */
+
+.role-rector .coordinator-access-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.role-rector .coordinator-access-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  min-width: 0;
+  min-height: 175px;
+  padding: 21px;
+
+  color: #fff1f5;
+  text-align: left;
+  font: inherit;
+
+  background: linear-gradient(145deg, #35101f, #260d18);
+  border: 1px solid rgba(190, 86, 121, 0.22);
+  border-radius: 17px;
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.role-rector .coordinator-access-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(230, 160, 184, 0.65);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+
+.role-rector .coordinator-access-card:focus-visible {
+  outline: 2px solid #e6a0b8;
+  outline-offset: 4px;
+}
+
+.role-rector .coordinator-access-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+
+  color: #e6a0b8;
+  background: rgba(159, 49, 88, 0.18);
+  border: 1px solid rgba(190, 86, 121, 0.18);
+  border-radius: 12px;
+}
+
+.role-rector .coordinator-access-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.role-rector .coordinator-access-copy {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  min-height: 130px;
+}
+
+.role-rector .coordinator-access-copy strong {
+  color: #fff1f5;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.role-rector .coordinator-access-copy > span {
+  margin-top: 7px;
+  color: #d9c2ca;
+  font-size: 12px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.role-rector .coordinator-access-copy em {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+
+  margin-top: auto;
+  padding-top: 16px;
+
+  color: #e6a0b8;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.role-rector .coordinator-access-copy em svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.role-rector .coordinator-access-card:hover .coordinator-access-copy em svg {
+  transform: translateX(4px);
+}
+
+/* RECORDATORIO */
+
+.role-rector .coordinator-reminder {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  margin-top: 25px;
+  padding: 22px;
+
+  background: linear-gradient(
+    110deg,
+    rgba(245, 158, 11, 0.11),
+    rgba(66, 40, 9, 0.14)
+  );
+
+  border: 1px solid rgba(251, 191, 36, 0.18);
+  border-radius: 16px;
+}
+
+.role-rector .coordinator-reminder-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  color: #e6a0b8;
+  background: rgba(245, 158, 11, 0.13);
+  border-radius: 12px;
+}
+
+.role-rector .coordinator-reminder-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.role-rector .coordinator-reminder-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.role-rector .coordinator-reminder-copy h2 {
+  margin: 0 0 6px;
+  color: #fff1f5;
+  font-size: 15px;
+}
+
+.role-rector .coordinator-reminder-copy p {
+  margin: 0;
+  color: #d9c2ca;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.role-rector .coordinator-reminder-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+
+  padding: 11px 13px;
+
+  color: #fff1f5;
+  background: #e6a0b8;
+  border: 1px solid #e6a0b8;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.role-rector .coordinator-reminder-button:hover {
+  background: #f4c5d5;
+}
+
+.role-rector .coordinator-reminder-button svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* PERFIL */
+
+.role-rector .coordinator-profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 27px;
+
+  background: linear-gradient(135deg, #35101f, #260d18);
+  border: 1px solid rgba(251, 191, 36, 0.22);
+  border-radius: 21px;
+}
+
+.role-rector .coordinator-profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 68px;
+  width: 68px;
+  height: 68px;
+
+  color: #f4c5d5;
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(190, 86, 121, 0.22);
+  border-radius: 19px;
+}
+
+.role-rector .coordinator-profile-avatar svg {
+  width: 31px;
+  height: 31px;
+}
+
+.role-rector .coordinator-profile-hero h1 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.role-rector .coordinator-profile-hero p {
+  margin: 0;
+  color: #e8cbd5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.role-rector .coordinator-profile-panel {
+  margin-top: 23px;
+  padding: 25px;
+  background: linear-gradient(145deg, #30101d, #200b14);
+  border: 1px solid rgba(190, 86, 121, 0.18);
+  border-radius: 19px;
+}
+
+.role-rector .coordinator-profile-panel h2 {
+  margin: 0 0 8px;
+  color: #fff1f5;
+  font-size: 20px;
+}
+
+.role-rector .coordinator-profile-description {
+  margin: 0 0 20px;
+  color: #d9c2ca;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.role-rector .coordinator-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.role-rector .coordinator-profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 17px;
+
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(190, 140, 158, 0.18);
+  border-radius: 12px;
+}
+
+.role-rector .coordinator-profile-field span {
+  color: #d9b8c5;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.role-rector .coordinator-profile-field strong {
+  color: #fff1f5;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 1000px) {
+  .role-rector .coordinator-access-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .role-rector .coordinator-welcome {
+    padding: 24px;
+  }
+
+  .role-rector .coordinator-hero-art {
+    display: none;
+  }
+
+  .role-rector .coordinator-reminder {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .role-rector .coordinator-reminder-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .role-rector .coordinator-access-grid,
+  .role-rector .coordinator-profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .role-rector .coordinator-welcome h1 {
+    font-size: 29px;
+  }
+
+  .role-rector .coordinator-profile-hero {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .role-rector .coordinator-reminder {
+    padding: 18px;
+  }
+
+  .role-rector .coordinator-profile-panel {
+
+
+/* =========================================================
+   APRENZY - RECTOR: formularios, tablas y estados
+   Paleta vinotinto. Estilos aislados para no afectar otros roles.
+   ========================================================= */
+.role-rector .role-home-rector {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 4px 0 30px;
+  color: #fff1f5;
+}
+.role-rector .coordinator-profile-field input,
+.role-rector .coordinator-profile-field select,
+.role-rector .coordinator-profile-field textarea {
+  width: 100%;
+  min-height: 43px;
+  box-sizing: border-box;
+  padding: 11px 13px;
+  color: #fff1f5;
+  background: #1c0a12;
+  border: 1px solid rgba(230,160,184,.28);
+  border-radius: 10px;
+  outline: none;
+  font: inherit;
+}
+.role-rector .coordinator-profile-field input:focus,
+.role-rector .coordinator-profile-field select:focus,
+.role-rector .coordinator-profile-field textarea:focus {
+  border-color: #d8799a;
+  box-shadow: 0 0 0 3px rgba(159,49,88,.22);
+}
+.role-rector .coordinator-profile-field input::placeholder {
+  color: #b99aa6;
+}
+.role-rector .coordinator-profile-panel form {
+  width: 100%;
+}
+.role-rector .coordinator-profile-panel .coordinator-section-heading button,
+.role-rector .coordinator-profile-panel > form button,
+.role-rector .coordinator-profile-panel button:not(.role-layout-nav-button) {
+  min-height: 40px;
+  padding: 10px 15px;
+  color: #fff1f5;
+  background: linear-gradient(135deg,#7f1d3f,#a33b60);
+  border: 1px solid rgba(230,160,184,.38);
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.role-rector .coordinator-profile-panel button:hover {
+  filter: brightness(1.12);
+}
+.role-rector .table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid rgba(190,86,121,.22);
+  border-radius: 13px;
+}
+.role-rector .table-responsive table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff1f5;
+  background: #1c0a12;
+  font-size: 13px;
+}
+.role-rector .table-responsive th {
+  padding: 13px 15px;
+  color: #f4c5d5;
+  background: #3a1022;
+  text-align: left;
+  white-space: nowrap;
+}
+.role-rector .table-responsive td {
+  padding: 12px 15px;
+  color: #ead5dd;
+  border-top: 1px solid rgba(190,86,121,.16);
+}
+.role-rector .table-responsive tbody tr:hover td {
+  background: rgba(159,49,88,.10);
+}
+.role-rector .form-error {
+  color: #ffb4b4;
+  background: rgba(153,27,27,.13);
+  border: 1px solid rgba(248,113,113,.28);
+  border-radius: 9px;
+  padding: 10px 12px;
+}
+.role-rector .form-success {
+  color: #a7f3d0;
+  background: rgba(5,150,105,.12);
+  border: 1px solid rgba(52,211,153,.25);
+  border-radius: 9px;
+  padding: 10px 12px;
+}
+.role-rector button:focus-visible,
+.role-rector a:focus-visible {
+  outline: 2px solid #e6a0b8;
+  outline-offset: 3px;
+}
+.role-rector .coordinator-access-card {
+  cursor: default;
+}
+.role-rector .coordinator-profile-description svg {
+  color: #e6a0b8;
+}}}
